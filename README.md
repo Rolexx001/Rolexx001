@@ -41,15 +41,15 @@ This GitHub reflects my learning journey, experiments, and my approach to writin
 
 ## 📊 GitHub Stats  
 
-![](https://github-readme-stats.vercel.app/api?username=DaemonGodx&theme=dark&hide_border=false&include_all_commits=true&count_private=true)  
+![](https://github-readme-stats.vercel.app/api?username=Rolexx001&theme=dark&hide_border=false&include_all_commits=true&count_private=true)  
 
-![](https://nirzak-streak-stats.vercel.app/?user=DaemonGodx&theme=dark&hide_border=false)  
+![](https://nirzak-streak-stats.vercel.app/?user=Rolexx001&theme=dark&hide_border=false)  
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DaemonGodx&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rolexx001&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=DaemonGodx&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=Rolexx001&icon=0&color=0)](https://visitcount.itsvg.in)
 
 ---
 
